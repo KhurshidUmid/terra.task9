@@ -1,0 +1,5 @@
+aws_region          = "us-east-1"
+project_id          = "cmtr-xv69vdlr"
+vpc_name            = "cmtr-xv69vdlr-vpc"
+public_subnet_name  = "cmtr-xv69vdlr-public-subnet-1"
+security_group_name = "cmtr-xv69vdlr-sg"
